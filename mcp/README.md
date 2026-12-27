@@ -10,7 +10,8 @@ proposals or hypotheses, not established results: the server is meant for readin
 
 ## Connect
 
-- **Claude (web, desktop):** Settings → Connectors → Add custom connector, paste the address above.
+- **Claude (web, desktop):** [Customize → Connectors](https://claude.ai/customize/connectors) → Add → Add custom connector, paste the address above. If asked about
+  authentication, choose \"No sign-in\".
 - **Claude Code:** `claude mcp add --transport http sve https://mcp.sve-t.com/mcp`
 - **Other clients:** add a remote server with the transport "Streamable HTTP" and the address above, without authentication.
 
