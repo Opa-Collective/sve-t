@@ -22,6 +22,6 @@ My later GDPR and DSA requests have received no substantive answer, and I have f
 false positive or a manual intervention is for the court to clarify. Until then this repository only points to the projects
 above. If the court finds that it was an honest mistake, I will restore everything here.
 
-Dr. Artiom A. Kovnatsky
+Dr. Artiom A. Kovnatsky, [sve-t.com](https://sve-t.com)
 
 *Licence of this page and of the project: [SVE License v6.0](https://huggingface.co/skovnats/sve-t/blob/main/LICENSE).*
