@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.skovnats/sve",
+  "title": "SVE corpus",
+  "description": "Search and read the full texts and code of SVE (Systemic Verification Engineering). Read-only.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/Opa-Collective/sve-t",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "websiteUrl": "https://sve-t.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sve-t.com/mcp"
+    }
+  ]
+}

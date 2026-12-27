@@ -9,6 +9,8 @@ the implementation is at an early stage.
 - Hugging Face: <https://huggingface.co/skovnats/sve-t>
 - Gitea: <https://gitea.com/skovnats/sve-t>
 
+To search and read the works from Claude or another AI app, connect the [MCP server](mcp/README.md): `https://mcp.sve-t.com/mcp`
+
 Licence registry: [sve-archive on Codeberg](https://codeberg.org/skovnats/sve-archive/src/branch/master/sve-license-registry).
 
 ## Why the code is not on GitHub
