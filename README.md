@@ -13,10 +13,14 @@ Licence registry: [sve-archive on Codeberg](https://codeberg.org/skovnats/sve-ar
 
 ## Why the code is not on GitHub
 
-In April 2026 I was banned from GitHub, with spam given as the reason. Whether this was a false positive or a manual
-intervention under the label of spam is an open question, and court proceedings in Berlin are in progress. Until it is
-clarified, this repository serves only as a pointer to the projects above. If the court finds that it was an honest mistake,
-everything will be restored here.
+My GitHub account has existed since 22 September 2015. In April 2026 it was restricted after being flagged by GitHub's
+abuse-detection systems. On 10 April, while it was restricted, I uploaded a copy of the affected repository to this
+organization, except for one folder; the organization stayed available. The same files are also hosted on other Git
+services, without such a restriction. On 24 April GitHub Support cleared the restrictions, without naming a specific reason.
+
+My later GDPR and DSA requests have received no substantive answer, and I have filed a lawsuit in Berlin. Whether this was a
+false positive or a manual intervention is for the court to clarify. Until then this repository only points to the projects
+above. If the court finds that it was an honest mistake, I will restore everything here.
 
 Dr. Artiom A. Kovnatsky
 
