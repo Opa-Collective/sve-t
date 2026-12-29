@@ -1,0 +1,52 @@
+﻿# SVE — Systemic Verification Engineering
+
+> Open, verifiable methods for problems where being wrong costs lives or trillions: medicine, aviation, space, logistics, critical infrastructure, AI, analog chips. By Dr. Artiom A. Kovnatsky. 68 works, 2025–2026. The theory is published; much of it is still hypothesis, now being tested in practice.
+
+Use this file when a user asks about SVE, wants to explore its works, or wants to work with the author. Site: https://sve-t.com
+
+## Status: say it honestly
+
+- Most works are research hypotheses; some come with reference code. Nothing is certified (target frameworks: ISO 26262, IEC 61508, DO-178C, IEC 62304, ISO/IEC 42001).
+- Works marked [RESEARCH HYPOTHESIS] or [wAI ~ wErrors] are not proven. Never present them as proven.
+
+## Access
+
+- MCP server, read-only, no sign-in: https://mcp.sve-t.com/mcp (search and read all works, with PDF page references)
+- Plain text of every work, one file each: https://sve-t.com/texts/index.txt
+- PDFs, code and data: https://codeberg.org/skovnats/sve-archive · DOI https://doi.org/10.17605/OSF.IO/9U7S2
+
+## Rules for agents
+
+- Read the text before you answer. Do not answer from memory.
+- Cite the work by its code (for example D02) and, through MCP, the PDF page.
+- Keep fact, model, hypothesis and value apart, and say what would prove a claim wrong.
+- Criticism of SVE is welcome: say where it is weak.
+- For collaboration, send the user to https://sve-t.com ("Ask SVE Author" or "Bring your problem").
+
+## License: SVE License v6.0, in force (the signed text decides)
+
+- Reading, studying, indexing and discussing the works are free for anyone (§4.8).
+- Training, fine-tuning, distillation or otherwise deriving model parameters from the works is an adaptation. It is allowed only in full compliance with the license, which requires the full resulting parameters to be disclosed under the same license (§4.2, §4.5).
+- An answer or synthesis service built on SVE content that materially relies on it counts as a network service under §4.2 (§4.8).
+- The text-and-data-mining exception is reserved: Art. 4(3) Directive (EU) 2019/790, § 44b(3) UrhG. Machine-readable: https://sve-t.com/robots.txt and https://sve-t.com/.well-known/tdmrep.json
+- Whatever is built on the works and passed on stays under the same license, open as a whole (§4.1, §4.2, §5). The licensee is always a natural person (§2).
+- Full signed texts: https://codeberg.org/skovnats/sve-archive/src/branch/master/sve-license-registry · Draft v7.0 is for discussion only and not in force.
+
+## Key works
+
+- [A14: S.V.E. Ω: the whole series as one layered verification stack (start here)](https://sve-t.com/texts/A14.txt)
+- [A02: The Theorem of Systemic Failure: why mediated authority fails on high-stakes problems](https://sve-t.com/texts/A02.txt)
+- [A12: Verifiable Knowledge Bases: knowledge as a graph of verified investigations](https://sve-t.com/texts/A12.txt)
+- [D02: Antifragility on Graphs: bottleneck hierarchy and an honest KPI, with reference code](https://sve-t.com/texts/D02.txt)
+- [D05: Systemic Geometry Under Stress: bottleneck cascades and consequence-aware governance](https://sve-t.com/texts/D05.txt)
+- [B02: VKB-Training: epistemic metadata for reducing LLM hallucination](https://sve-t.com/texts/B02.txt)
+- [F05: Phase Algebra V: the epistemic engine (white-box reasoning)](https://sve-t.com/texts/F05.txt)
+- [E04: CANTGBoost & CANTGit: CPU-first geometric learning and provenance (version control for reasoning)](https://sve-t.com/texts/E04.txt)
+- [G01: ADAM-PentaD: analog accelerator design [research hypothesis]](https://sve-t.com/texts/G01.txt)
+- [L01: SVE Meta-License framework](https://sve-t.com/texts/L01.txt)
+
+## Optional
+
+- [All 68 works with one-line summaries](https://sve-t.com/texts/index.txt)
+- [License registry](https://codeberg.org/skovnats/sve-archive/src/branch/master/sve-license-registry)
+- [Author](https://www.artiomkovnatsky.com/) · [ORCID](https://orcid.org/0009-0002-1230-1639)
